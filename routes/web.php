@@ -12,4 +12,4 @@ Route::get('produto/create', ProdutoCreate::class)->name('produto.create');
 Route::get('produto/edit/{id}', ProdutoEdit::class)->name('produto.edit');
 Route::get('produto', ProdutoIndex::class)->name('produto.index');
 Route::get('movimentacao/create', MovimentacaoCreate::class)->name('movimentacao.create');
-Route::get('movimentacao', MovimentacaoIndex::class)->name('movimentacao.index');
+Route::get('movimentacao/index', MovimentacaoIndex::class)->name('movimentacao.index');

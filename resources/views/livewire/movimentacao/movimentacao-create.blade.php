@@ -10,7 +10,7 @@
         <div class="alert alert-sucess">{{session('message')}}</div>
         @endif
         @if($alertaEstoqueBaixo)
-        <div class="alert alert-warning">{{alertaEstoqueBaixo}}</div>
+        <div class="alert alert-warning">{{$alertaEstoqueBaixo}}</div>
         @endif
         {{-- Formulario de Movimentacao --}}
         <div class="card mb-4">
